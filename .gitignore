@@ -3,3 +3,6 @@
 *.generated.*
 # What the containers store: the database, the images, certificates.
 data/
+# Agent workflow scratch.
+.superpowers/
+docs/superpowers/
